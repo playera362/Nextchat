@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp",
+  "description": "Modern real-time messaging app with unique UID contacts, voice notes, calls, statuses, and unlimited chunked file sharing.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
